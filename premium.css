@@ -177,21 +177,24 @@ main{padding:0 14px}
 
 /* install + note */
 .dlbtn{
-  display:flex; align-items:center; justify-content:flex-start; gap:13px;
-  padding:13px 15px; border-radius:12px; min-height:0;
+  display:flex; align-items:center; justify-content:space-between; gap:14px;
+  padding:14px 15px; border-radius:12px; min-height:0;
   background:#0C0E12; border:1px solid var(--hair); box-shadow:none; text-align:left;
 }
-.dlbtn svg{
-  width:18px; height:18px; flex:0 0 18px; align-self:center;
-  stroke:var(--signal); padding:0; margin:0;
+.dlbtn > svg{display:none}
+.dlbtn::after{
+  content:"\2193"; order:2; flex:0 0 36px; width:36px; height:36px; border-radius:9px;
+  display:grid; place-items:center; background:rgba(216,244,90,.10);
+  border:1px solid rgba(216,244,90,.30); color:var(--signal);
+  font-family:var(--f-mono); font-size:16px; line-height:1;
 }
-.dlb{display:block; flex:1 1 auto; min-width:0; text-align:left}
+.dlb{order:1; display:block; flex:1 1 auto; min-width:0; text-align:left}
 .dlb b{
   display:block; text-align:left; font-family:var(--f-en); font-size:13px; font-weight:600;
-  line-height:1.4; letter-spacing:-.005em; color:var(--fg);
+  line-height:1.45; letter-spacing:-.005em; color:var(--fg);
 }
 .dlb s{
-  display:block; text-align:left; margin-top:3px; font-family:var(--f-en); font-size:10.5px;
+  display:block; text-align:left; margin-top:4px; font-family:var(--f-en); font-size:10.5px;
   font-weight:400; line-height:1.5; letter-spacing:0; color:var(--fg-3); text-decoration:none;
 }
 body.te .dlb b{font-family:var(--f-te-head); font-size:13.5px; line-height:1.5}
